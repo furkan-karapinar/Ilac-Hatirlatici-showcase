@@ -6,9 +6,9 @@
 ![SQLite](https://img.shields.io/badge/SQLite-%C5%9Fifreli-003B57?logo=sqlite&logoColor=white)
 ![Test](https://img.shields.io/badge/otomatik_test-49-2ea44f)
 
-[![İlaç Hatırlatıcı tanıtım filminin kapağı](assets/kapak.png)](assets/tanitim.mp4)
+https://github.com/user-attachments/assets/673cd1b6-1e62-48a5-8df0-a2150af4e344
 
-▶ [Tanıtım filmini izle](assets/tanitim.mp4) (48 sn, sesli) · [altyazı](assets/tanitim-altyazi.srt)
+Tanıtım filmi: 48 sn, sesli · [filmi indir](assets/tanitim.mp4?raw=true) · [altyazı](assets/tanitim-altyazi.srt)
 
 **Durum:** Geliştirme sürüyor, henüz bir mağazada yayımlanmadı.
 
