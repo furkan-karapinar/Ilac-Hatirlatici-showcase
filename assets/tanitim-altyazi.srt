@@ -1,0 +1,59 @@
+﻿1
+00:00:00,350 --> 00:00:01,801
+İlaç saatlerini unutuyordum.
+
+2
+00:00:02,271 --> 00:00:04,965
+Kutuda kaç tane kaldığını da takip etmek istiyordum.
+
+3
+00:00:05,435 --> 00:00:06,886
+Ücretsiz bir uygulama vardı.
+
+4
+00:00:07,086 --> 00:00:10,143
+O da ücretli olunca, kendi uygulamamı yazmaya karar verdim.
+
+5
+00:00:10,613 --> 00:00:13,048
+Flutter ile bir Android uygulaması geliştirdim.
+
+6
+00:00:13,248 --> 00:00:15,787
+İlacın adı, saati ve kalan adedi forma giriliyor.
+
+7
+00:00:16,257 --> 00:00:18,330
+Saati gelince telefona bildirim düşüyor.
+
+8
+00:00:18,800 --> 00:00:22,789
+İlacı alınca, uygulamayı açmadan bildirimdeki
+"Aldım" düğmesine basmak yetiyor.
+
+9
+00:00:23,259 --> 00:00:25,383
+Kalan adet de kendiliğinden bir azalıyor.
+
+10
+00:00:25,853 --> 00:00:29,688
+İlaç azalınca uygulama listede uyarıyor, kaç tane kaldığını da gösteriyor.
+
+11
+00:00:30,158 --> 00:00:34,251
+Uygulamanın internet izni yok, ilaç
+bilgileri telefonda şifreli olarak duruyor.
+
+12
+00:00:34,721 --> 00:00:38,452
+Böylece ilaç saatini akılda tutmak da kutudakileri saymak da gerekmiyor.
+
+13
+00:00:38,922 --> 00:00:42,756
+Kendi ihtiyacım için başladığım bu
+uygulamayı geliştirmeye devam ediyorum.
+
+14
+00:00:43,226 --> 00:00:46,956
+Başka sorunları nasıl çözdüğümü GitHub'daki projelerimde görebilirsiniz.
+
